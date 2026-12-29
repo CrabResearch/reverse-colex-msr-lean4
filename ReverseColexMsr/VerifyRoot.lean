@@ -1,2 +1,5 @@
 import Proofs.ReverseColexMsr.RC_A1_TransferTreeAndConcat
 import Proofs.ReverseColexMsr.RC_ASM_SuccessorChargeAndMain
+import Proofs.ReverseColexMsr.RC_B1_RamAlgorithmAndLinearSpace
+import Proofs.ReverseColexMsr.RC_B2_ManuscriptIndexCostAndWorkspace
+import Proofs.ReverseColexMsr.RC_B3_BarrierProgramAndLinearRam

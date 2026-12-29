@@ -1,4 +1,4 @@
-import Proofs.ReverseColexMsr.RC_ASM_SuccessorChargeAndMain
+import ReverseColexMsr.VerifyRoot
 
 #print axioms Proofs.ReverseColexMsr.RC_ASM.rc_prop_successor
 #print axioms Proofs.ReverseColexMsr.RC_ASM.rc_cor_source
@@ -7,3 +7,23 @@ import Proofs.ReverseColexMsr.RC_ASM_SuccessorChargeAndMain
 #print axioms Proofs.ReverseColexMsr.RC_ASM.barrier_example
 #print axioms Proofs.ReverseColexMsr.RC_ASM.counterexample
 #print axioms Proofs.ReverseColexMsr.RC_ASM.rc_main
+#print axioms Proofs.ReverseColexMsr.RC_B1.ram_generation
+#print axioms Proofs.ReverseColexMsr.RC_B2.finish_scan
+#print axioms Proofs.ReverseColexMsr.RC_B2.layout_injective
+#print axioms Proofs.ReverseColexMsr.RC_B2.footprint
+#print axioms Proofs.ReverseColexMsr.RC_B2.simulate
+#print axioms Proofs.ReverseColexMsr.RC_B2.time_bound
+#print axioms Proofs.ReverseColexMsr.RC_B2.manuscript_ram
+#print axioms Proofs.ReverseColexMsr.RC_B2.raw_index_free
+#print axioms Proofs.ReverseColexMsr.RC_B2.all_index_free
+#print axioms Proofs.ReverseColexMsr.RC_B2.no_uniform_index_bound
+#print axioms Proofs.ReverseColexMsr.RC_B2.build_not_output_linear
+#print axioms Proofs.ReverseColexMsr.RC_B2.rc_b2_main
+#print axioms Proofs.ReverseColexMsr.RC_B2.rc_b2_source
+#print axioms Proofs.ReverseColexMsr.RC_B3.barrier_call
+#print axioms Proofs.ReverseColexMsr.RC_B3.barrier_member
+#print axioms Proofs.ReverseColexMsr.RC_B3.initialization_le_output
+#print axioms Proofs.ReverseColexMsr.RC_B3.zero_fill
+#print axioms Proofs.ReverseColexMsr.RC_B3.rc_b3_main
+#print axioms Proofs.ReverseColexMsr.RC_B3.rc_cor_barrier_ram
+#print axioms Proofs.ReverseColexMsr.RC_B3.barrier_example_ram
